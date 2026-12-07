@@ -32,7 +32,7 @@ build/
 credentials.json
 secrets.json
 
-# Uploaded datasets
+# Uploaded and private datasets
 backend/uploads/
 uploads/
 test datasets/
@@ -46,7 +46,7 @@ test datasets/
 # AI model files
 *.gguf
 *.safetensors
-*.ollama/
+.ollama/
 
 # Logs
 *.log
@@ -62,7 +62,15 @@ Thumbs.db
 # Temporary archives
 *.zip
 
-
 # Temporary test image
 test.avif
 
+# Generated benchmark results
+*_benchmark_results.json
+agent_e2e_results.json
+
+# Accidental files
+e of DataPilot AI*
+
+# Frontend template README
+/frontend/README.md
