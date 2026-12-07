@@ -1,0 +1,78 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.hypothesis/
+.mypy_cache/
+.ruff_cache/
+
+# Test coverage
+.coverage
+htmlcov/
+
+# Frontend dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+.vite/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Uploaded datasets
+backend/uploads/
+uploads/
+test datasets/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+
+# AI model files
+*.gguf
+*.safetensors
+*.ollama/
+
+# Logs
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary archives
+*.zip
+
+# README (temporary, until documentation is ready)
+/README.md
+# Generated benchmark results
+*_benchmark_results.json
+agent_e2e_results.json
+
+# Temporary test image
+test.avif
+
+# Documentation (temporary)
+README.md
+
+# Accidental file
+e of DataPilot AI*
