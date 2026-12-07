@@ -62,17 +62,7 @@ Thumbs.db
 # Temporary archives
 *.zip
 
-# README (temporary, until documentation is ready)
-/README.md
-# Generated benchmark results
-*_benchmark_results.json
-agent_e2e_results.json
 
 # Temporary test image
 test.avif
 
-# Documentation (temporary)
-README.md
-
-# Accidental file
-e of DataPilot AI*
